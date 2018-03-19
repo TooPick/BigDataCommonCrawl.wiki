@@ -15,7 +15,7 @@
 * quelle homogénéité de la répartition des suffixes ?
 ## 3. Passage sur le cloud (au besoin pour les TLD, tres probablement indispensable pour la récup des données de scraping)
 
-* mettre au point l'archive locale WARC et les outils d'acces (se réferrer au doc écrit par Eric sur D)
+* mettre au point l'archive locale WARC et les outils d'acces
 ## 0. Points divers (cartographie)
 
 * y a-t-il des redirections massives ?
